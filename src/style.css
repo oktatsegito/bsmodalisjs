@@ -1,0 +1,11 @@
+h1 {
+    color: navy;
+}
+
+.modalBox {
+    display: none;
+}
+
+.modal-backdrop {
+    display: none;
+}
